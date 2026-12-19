@@ -1,0 +1,12 @@
+=== check_lean.sh ===
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'DenseMemory.erase_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMemory.below_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseMemory.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== verify_pc4503.py ===
+Exact growth and concentration margins passed.
+Erasure and decoder inequalities passed for 65280 pairs.
+Exact signed partition and deletion tests passed on 1024 subsets.
+All 64 anchor subsets and 32 sectors passed. Maximum error 5.66e-14
+Bath identities passed. Maximum error 1.39e-16

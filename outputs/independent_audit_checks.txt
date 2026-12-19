@@ -1,0 +1,6 @@
+NumPy 2.4.4
+Folded torus: words, split, centralizer, split centralizer = 262144 260100 16 4  | wrong metric detected
+Signed gas: 69 polymers, 196608 deletion pairs, max ratio 1.06880350
+Dyson: 13 disconnected subsets x 32 sectors, max error 9.4e-13, omitted check edge 0.0475
+KMS: 18 jumps, max residual 8.88e-16, wrong sign stationarity 0.0107
+PASS
